@@ -19,7 +19,7 @@ Every case study follows twelve sections: headline and summary, at a glance, the
 1. Get permission to record and to use names and quotes. Collect any usage data the customer has approved.
 2. Run the interview with `interview-questions.md`.
 3. Paste the transcript into `prompts/01-draft-case-study.md` and run it.
-4. Run `prompts/02-claims-check.md` and send the customer the draft with the list of questions.
+4. Run `prompts/02-claim-check.md` and send the customer the draft with the list of questions.
 5. Once the customer approves, run `prompts/03-linkedin-post.md`.
 
 ## What's inside
@@ -27,7 +27,11 @@ Every case study follows twelve sections: headline and summary, at a glance, the
 - `interview-questions.md`: questions grouped by section, plus interview tips
 - `case-study-template.md`: what each section must contain, with lengths
 - `prompts/01-draft-case-study.md`: transcript to case study
-- `prompts/02-claims-check.md`: checks every number, quote and claim
+- `prompts/02-claim-check.md`: checks every number, quote and claim
 - `prompts/03-linkedin-post.md`: approved case study to LinkedIn post
 - `examples/sample-case-study.md`: a full worked example with a fictional company
 - `examples/sample-linkedin-post.md`: the matching post
+
+## Use it as a Claude skill
+
+`skills/case-study-from-interview/SKILL.md` packages the three passes so you can add it to Claude as a skill.
